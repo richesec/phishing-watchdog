@@ -1,5 +1,49 @@
 [
   {
+    "domain": "beta.slate.amazon.dev",
+    "link": "https://richesec.github.io/phishing-watchdog/check/beta.slate.amazon.dev.html",
+    "date": "2026-11-29T04:30:28.272139+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "beta.slate.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/beta.slate.amazon.com.html",
+    "date": "2026-11-29T04:30:28.061770+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "rst-zaz.aka.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/rst-zaz.aka.amazon.com.html",
+    "date": "2026-11-29T04:30:27.956450+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "tmga.aea.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/tmga.aea.amazon.com.html",
+    "date": "2026-11-29T04:30:27.767708+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "bu-partner-monitoring.paypal.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/bu-partner-monitoring.paypal.com.html",
     "date": "2026-11-28T14:43:46.537049+00:00",
@@ -11101,52 +11145,6 @@
     "domain": "track-in-preprod.dub.xcorp.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/track-in-preprod.dub.xcorp.amazon.com.html",
     "date": "2026-11-21T13:52:45.180300+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "track-it.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/track-it.integ.amazon.com.html",
-    "date": "2026-11-21T13:52:45.123837+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "search-test-service.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/search-test-service.corp.amazon.com.html",
-    "date": "2026-11-21T13:52:45.092779+00:00",
-    "mx": false,
-    "keywords": [
-      "service"
-    ],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 40,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "dealsinternalwebsite-cn.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/dealsinternalwebsite-cn.amazon.com.html",
-    "date": "2026-11-21T13:52:45.065292+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "gdpr.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/gdpr.corp.amazon.com.html",
-    "date": "2026-11-21T13:52:45.034280+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
