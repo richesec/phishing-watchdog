@@ -1,5 +1,505 @@
 [
   {
+    "domain": "www.test03.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test03.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:08.584449+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "datastudio.eu.cloud.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/datastudio.eu.cloud.google.com.html",
+    "date": "2026-12-19T20:44:08.574826+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.raptordocssearch.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.raptordocssearch.qa.paypal.com.html",
+    "date": "2026-12-19T20:44:08.545594+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "calljoy.area120.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/calljoy.area120.google.com.html",
+    "date": "2026-12-19T20:44:08.513280+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "console.it.cloud.google",
+    "link": "https://richesec.github.io/phishing-watchdog/check/console.it.cloud.google.html",
+    "date": "2026-12-19T20:44:08.485444+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "icloud",
+    "brand_similarity": 0.83,
+    "threat_score": 29,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "smcbatch.g.paypalinc.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/smcbatch.g.paypalinc.com.html",
+    "date": "2026-12-19T20:44:08.415546+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "ping.feedburner.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/ping.feedburner.google.com.html",
+    "date": "2026-12-19T20:44:08.397253+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "ssl.google-analytics.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/ssl.google-analytics.com.html",
+    "date": "2026-12-19T20:44:08.344421+00:00",
+    "mx": false,
+    "keywords": [
+      "ssl",
+      "google-"
+    ],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 45,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "s.svc-1.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/s.svc-1.google.com.html",
+    "date": "2026-12-19T20:44:08.308224+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "console.sa.cloud.google",
+    "link": "https://richesec.github.io/phishing-watchdog/check/console.sa.cloud.google.html",
+    "date": "2026-12-19T20:44:08.232598+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "icloud",
+    "brand_similarity": 0.83,
+    "threat_score": 29,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "api.test21.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/api.test21.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:08.135078+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "accounts.mandiant.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/accounts.mandiant.com.html",
+    "date": "2026-12-19T20:44:08.091143+00:00",
+    "mx": false,
+    "keywords": [
+      "account"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "region1.app-analytics-services.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/region1.app-analytics-services.com.html",
+    "date": "2026-12-19T20:44:08.064831+00:00",
+    "mx": false,
+    "keywords": [
+      "service"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "definity-dev.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/definity-dev.qa.paypal.com.html",
+    "date": "2026-12-19T20:44:08.035559+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "golang.google.cn",
+    "link": "https://richesec.github.io/phishing-watchdog/check/golang.google.cn.html",
+    "date": "2026-12-19T20:44:08.015314+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "pointofsale-s.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/pointofsale-s.paypal.com.html",
+    "date": "2026-12-19T20:44:07.964549+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "uptycsven.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/uptycsven.paypal.com.html",
+    "date": "2026-12-19T20:44:07.917468+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "securityscanservices.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/securityscanservices.qa.paypal.com.html",
+    "date": "2026-12-19T20:44:07.899163+00:00",
+    "mx": false,
+    "keywords": [
+      "security",
+      "service"
+    ],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 45,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.au-cdr.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.au-cdr.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:07.881624+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "googleapps.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/googleapps.com.html",
+    "date": "2026-12-19T20:44:07.793637+00:00",
+    "mx": true,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 60,
+    "threat_level": "HIGH"
+  },
+  {
+    "domain": "console.au.cloud.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/console.au.cloud.google.com.html",
+    "date": "2026-12-19T20:44:07.672488+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "api.test58.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/api.test58.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:07.642473+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "cloud.google",
+    "link": "https://richesec.github.io/phishing-watchdog/check/cloud.google.html",
+    "date": "2026-12-19T20:44:07.631087+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "icloud",
+    "brand_similarity": 0.83,
+    "threat_score": 29,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "support.registry-sandbox.google",
+    "link": "https://richesec.github.io/phishing-watchdog/check/support.registry-sandbox.google.html",
+    "date": "2026-12-19T20:44:07.562282+00:00",
+    "mx": false,
+    "keywords": [
+      "support"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "www.test54.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test54.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:07.352870+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "googlesverige.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/googlesverige.com.html",
+    "date": "2026-12-19T20:44:07.334591+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.stage2du62.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.stage2du62.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:07.217210+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "console.in.cloud.google",
+    "link": "https://richesec.github.io/phishing-watchdog/check/console.in.cloud.google.html",
+    "date": "2026-12-19T20:44:07.197150+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "icloud",
+    "brand_similarity": 0.83,
+    "threat_score": 29,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "google.berlin",
+    "link": "https://richesec.github.io/phishing-watchdog/check/google.berlin.html",
+    "date": "2026-12-19T20:44:07.115970+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.ppro.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.ppro.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:06.886748+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "pointofsale.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/pointofsale.paypal.com.html",
+    "date": "2026-12-19T20:44:06.858492+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "emsadmin.sandbox.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/emsadmin.sandbox.paypal.com.html",
+    "date": "2026-12-19T20:44:06.800082+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "partners.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/partners.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:06.778935+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "owls.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/owls.qa.paypal.com.html",
+    "date": "2026-12-19T20:44:06.614324+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "googlestore.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/googlestore.com.html",
+    "date": "2026-12-19T20:44:06.593266+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "misc.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/misc.google.com.html",
+    "date": "2026-12-19T20:44:06.457838+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.test42.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test42.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:06.429744+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "googlecert.net",
+    "link": "https://richesec.github.io/phishing-watchdog/check/googlecert.net.html",
+    "date": "2026-12-19T20:44:06.371431+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "keymakerapi-ctrlplane-vip.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/keymakerapi-ctrlplane-vip.qa.paypal.com.html",
+    "date": "2026-12-19T20:44:06.272038+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "wallet.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/wallet.com.html",
+    "date": "2026-12-19T20:44:06.238827+00:00",
+    "mx": false,
+    "keywords": [
+      "wallet"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 20,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "youtubemobilesupport.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/youtubemobilesupport.com.html",
+    "date": "2026-12-19T20:44:06.192166+00:00",
+    "mx": true,
+    "keywords": [
+      "support"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 30,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "www.test48.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test48.stage.paypal.com.html",
+    "date": "2026-12-19T20:44:06.052058+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "enterprise.gemini.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/enterprise.gemini.google.com.html",
+    "date": "2026-12-19T20:44:06.002562+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "optimaweb.g.dev.paypalinc.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/optimaweb.g.dev.paypalinc.com.html",
+    "date": "2026-12-19T20:44:05.973111+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "k8s2-fr-qyujol2m-xo-testing-tool-ingress-hw-idhaha3u-vip.dev52-test-apps-gke-generic.dev52.cbf.dev.paypalinc.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/k8s2-fr-qyujol2m-xo-testing-tool-ingress-hw-idhaha3u-vip.dev52-test-apps-gke-generic.dev52.cbf.dev.paypalinc.com.html",
     "date": "2026-12-19T16:15:24.572366+00:00",
@@ -10611,501 +11111,5 @@
     "brand_similarity": 1.0,
     "threat_score": 35,
     "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.te-hawki.qa.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.te-hawki.qa.paypal.com.html",
-    "date": "2026-12-17T21:38:17.651434+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "www.googleoptimize.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/www.googleoptimize.com.html",
-    "date": "2026-12-17T21:38:17.623185+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "uptycsbrt.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/uptycsbrt.paypal.com.html",
-    "date": "2026-12-17T21:38:17.592884+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "clickserver.googleads.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/clickserver.googleads.com.html",
-    "date": "2026-12-17T21:38:17.561583+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "mlcc.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/mlcc.google.com.html",
-    "date": "2026-12-17T21:38:17.501444+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "click.fastlane-emails.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/click.fastlane-emails.paypal.com.html",
-    "date": "2026-12-17T21:38:17.472447+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api-m.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api-m.paypal.com.html",
-    "date": "2026-12-17T21:38:17.429614+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "console.uk.cloud.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/console.uk.cloud.google.com.html",
-    "date": "2026-12-17T21:38:17.390894+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "www.zukunftswerkstatt.de",
-    "link": "https://richesec.github.io/phishing-watchdog/check/www.zukunftswerkstatt.de.html",
-    "date": "2026-12-17T21:38:17.366303+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "att",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "console.sa.cloud.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/console.sa.cloud.google.com.html",
-    "date": "2026-12-17T21:38:17.294186+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "android-jenkins.qa.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/android-jenkins.qa.paypal.com.html",
-    "date": "2026-12-17T21:38:17.266961+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "hcaptcha.sandbox.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/hcaptcha.sandbox.paypal.com.html",
-    "date": "2026-12-17T21:38:17.236354+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "discover.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/discover.google.com.html",
-    "date": "2026-12-17T21:38:17.203557+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "lookerstudio.eu.cloud.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/lookerstudio.eu.cloud.google.com.html",
-    "date": "2026-12-17T21:38:17.176187+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "pittpatt.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/pittpatt.com.html",
-    "date": "2026-12-17T21:38:17.153166+00:00",
-    "mx": true,
-    "keywords": [],
-    "brand_match": "att",
-    "brand_similarity": 1.0,
-    "threat_score": 60,
-    "threat_level": "HIGH"
-  },
-  {
-    "domain": "android.clients.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/android.clients.google.com.html",
-    "date": "2026-12-17T21:38:17.077540+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "poc-dynamic.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/poc-dynamic.paypal.com.html",
-    "date": "2026-12-17T21:38:17.012773+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "www.te-rcpcnodeweb.qa.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/www.te-rcpcnodeweb.qa.paypal.com.html",
-    "date": "2026-12-17T21:38:16.983713+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "www.keep.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/www.keep.google.com.html",
-    "date": "2026-12-17T21:38:16.960023+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "tbv4proxy.vps.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/tbv4proxy.vps.paypal.com.html",
-    "date": "2026-12-17T21:38:16.931460+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "app-ads-services.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/app-ads-services.com.html",
-    "date": "2026-12-17T21:38:16.915381+00:00",
-    "mx": false,
-    "keywords": [
-      "service"
-    ],
-    "brand_match": null,
-    "brand_similarity": null,
-    "threat_score": 5,
-    "threat_level": "LOW"
-  },
-  {
-    "domain": "google-analytics.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/google-analytics.com.html",
-    "date": "2026-12-17T12:03:32.266362+00:00",
-    "mx": false,
-    "keywords": [
-      "google-"
-    ],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 40,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.test33.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.test33.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:32.236431+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.izettle.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.izettle.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:32.202321+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "region1.google-analytics.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/region1.google-analytics.com.html",
-    "date": "2026-12-17T12:03:32.154148+00:00",
-    "mx": false,
-    "keywords": [
-      "google-"
-    ],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 40,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.salesforce.csi2.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.salesforce.csi2.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:32.128399+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.test39.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.test39.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:32.070397+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "argo-ti.qa.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/argo-ti.qa.paypal.com.html",
-    "date": "2026-12-17T12:03:32.025293+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "smcapp.g.paypalinc.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/smcapp.g.paypalinc.com.html",
-    "date": "2026-12-17T12:03:31.962883+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "smcserv-vip.ccg14.slc.paypalinc.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/smcserv-vip.ccg14.slc.paypalinc.com.html",
-    "date": "2026-12-17T12:03:31.888836+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.metamask.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.metamask.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:31.813652+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "sjc.stats.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/sjc.stats.paypal.com.html",
-    "date": "2026-12-17T12:03:31.760444+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "smcserv-vip.phx.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/smcserv-vip.phx.paypal.com.html",
-    "date": "2026-12-17T12:03:31.709047+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.test57.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.test57.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:31.680574+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "fastlane-edge.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/fastlane-edge.paypal.com.html",
-    "date": "2026-12-17T12:03:31.625836+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "googletagmanager.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/googletagmanager.com.html",
-    "date": "2026-12-17T12:03:31.516818+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.financing.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.financing.paypal.com.html",
-    "date": "2026-12-17T12:03:31.476870+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "uptycspay.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/uptycspay.paypal.com.html",
-    "date": "2026-12-17T12:03:31.450612+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api.test19.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.test19.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:31.389854+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "cloud-hardware-customer-connect.google",
-    "link": "https://richesec.github.io/phishing-watchdog/check/cloud-hardware-customer-connect.google.html",
-    "date": "2026-12-17T12:03:31.345152+00:00",
-    "mx": false,
-    "keywords": [
-      "customer"
-    ],
-    "brand_match": null,
-    "brand_similarity": null,
-    "threat_score": 5,
-    "threat_level": "LOW"
-  },
-  {
-    "domain": "app-analytics-services.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/app-analytics-services.com.html",
-    "date": "2026-12-17T12:03:31.285635+00:00",
-    "mx": false,
-    "keywords": [
-      "service"
-    ],
-    "brand_match": null,
-    "brand_similarity": null,
-    "threat_score": 5,
-    "threat_level": "LOW"
-  },
-  {
-    "domain": "api.test50.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api.test50.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:31.179703+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "www.test19.stage.paypal.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/www.test19.stage.paypal.com.html",
-    "date": "2026-12-17T12:03:31.127615+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "paypal",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "looker.chronicle.security",
-    "link": "https://richesec.github.io/phishing-watchdog/check/looker.chronicle.security.html",
-    "date": "2026-12-17T12:03:31.073977+00:00",
-    "mx": false,
-    "keywords": [
-      "security"
-    ],
-    "brand_match": null,
-    "brand_similarity": null,
-    "threat_score": 5,
-    "threat_level": "LOW"
   }
 ]
