@@ -1,5 +1,49 @@
 [
   {
+    "domain": "aistudio.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/aistudio.google.com.html",
+    "date": "2026-12-20T11:21:39.955244+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "colab.research.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/colab.research.google.com.html",
+    "date": "2026-12-20T11:21:39.925221+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "google.ventures",
+    "link": "https://richesec.github.io/phishing-watchdog/check/google.ventures.html",
+    "date": "2026-12-20T11:21:39.888471+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "alm-api-qa1.qa.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/alm-api-qa1.qa.paypal.com.html",
+    "date": "2026-12-20T11:21:39.619262+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "tbv4proxy.vps.paypal.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/tbv4proxy.vps.paypal.com.html",
     "date": "2026-12-20T02:46:28.991440+00:00",
@@ -11071,52 +11115,6 @@
     "domain": "supbt-water-beta.corp.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/supbt-water-beta.corp.amazon.com.html",
     "date": "2026-12-18T03:05:11.187056+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "daxterui.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/daxterui.corp.amazon.com.html",
-    "date": "2026-12-18T03:05:11.155209+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "rds-op-springfield.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/rds-op-springfield.amazon.com.html",
-    "date": "2026-12-18T03:05:11.134320+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "speakerid-p11n-support.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/speakerid-p11n-support.integ.amazon.com.html",
-    "date": "2026-12-18T03:05:11.118638+00:00",
-    "mx": false,
-    "keywords": [
-      "support"
-    ],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 40,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "alms-cn-master.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/alms-cn-master.amazon.com.html",
-    "date": "2026-12-18T03:05:11.074722+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
