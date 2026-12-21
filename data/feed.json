@@ -1,5 +1,106 @@
 [
   {
+    "domain": "beta.partner-portal.pv.amazon.dev",
+    "link": "https://richesec.github.io/phishing-watchdog/check/beta.partner-portal.pv.amazon.dev.html",
+    "date": "2026-12-21T13:47:22.380638+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "me-central-1.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/me-central-1.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:22.193433+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "me-central-1.beta.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/me-central-1.beta.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:22.089204+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "eu-south-2.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/eu-south-2.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:21.997130+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "eu-south-2.beta.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/eu-south-2.beta.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:21.855447+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "support.v2.learn-beta.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/support.v2.learn-beta.amazon.com.html",
+    "date": "2026-12-21T13:47:21.673697+00:00",
+    "mx": false,
+    "keywords": [
+      "support"
+    ],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 40,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "ap-southeast-4.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/ap-southeast-4.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:21.409011+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "ap-southeast-4.beta.acm-certificates.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/ap-southeast-4.beta.acm-certificates.amazon.com.html",
+    "date": "2026-12-21T13:47:21.306705+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "file.signage.amazon.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/file.signage.amazon.com.html",
+    "date": "2026-12-21T13:47:21.104671+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "amazon",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "looker-staging.chronicle.security",
     "link": "https://richesec.github.io/phishing-watchdog/check/looker-staging.chronicle.security.html",
     "date": "2026-12-21T03:01:53.726709+00:00",
@@ -11012,105 +11113,6 @@
     "domain": "conference-alpha.integ.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/conference-alpha.integ.amazon.com.html",
     "date": "2026-12-18T03:05:16.596859+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "amazonlantern-pre-prod.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/amazonlantern-pre-prod.corp.amazon.com.html",
-    "date": "2026-12-18T03:05:16.574503+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "kfrs-ui-ap-nrt.nrt.proxy.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/kfrs-ui-ap-nrt.nrt.proxy.amazon.com.html",
-    "date": "2026-12-18T03:05:16.557709+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "browse-monitoring-fe.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/browse-monitoring-fe.amazon.com.html",
-    "date": "2026-12-18T03:05:16.528967+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "browse-bsf-explorer-fe.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/browse-bsf-explorer-fe.amazon.com.html",
-    "date": "2026-12-18T03:05:16.512817+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "browse-classification-cn.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/browse-classification-cn.amazon.com.html",
-    "date": "2026-12-18T03:05:16.483010+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "rds-op-devo.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/rds-op-devo.amazon.com.html",
-    "date": "2026-12-18T03:05:16.464947+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "infrastructure-zhy.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/infrastructure-zhy.corp.amazon.com.html",
-    "date": "2026-12-18T03:05:16.445113+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "beta.slate.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/beta.slate.amazon.com.html",
-    "date": "2026-12-18T03:05:16.432660+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "fats-na-gamma.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/fats-na-gamma.amazon.com.html",
-    "date": "2026-12-18T03:05:16.347539+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
