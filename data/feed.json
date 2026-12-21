@@ -1,5 +1,62 @@
 [
   {
+    "domain": "looker-staging.chronicle.security",
+    "link": "https://richesec.github.io/phishing-watchdog/check/looker-staging.chronicle.security.html",
+    "date": "2026-12-21T03:01:53.726709+00:00",
+    "mx": false,
+    "keywords": [
+      "security"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "www.test13.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test13.stage.paypal.com.html",
+    "date": "2026-12-21T03:01:53.629750+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "mlcc.google.cn",
+    "link": "https://richesec.github.io/phishing-watchdog/check/mlcc.google.cn.html",
+    "date": "2026-12-21T03:01:53.605538+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "payflowpro.ccg13.slc.paypalinc.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/payflowpro.ccg13.slc.paypalinc.com.html",
+    "date": "2026-12-21T03:01:53.577921+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "data.fastlane-email.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/data.fastlane-email.paypal.com.html",
+    "date": "2026-12-21T03:01:53.506848+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "adwords.google.de",
     "link": "https://richesec.github.io/phishing-watchdog/check/adwords.google.de.html",
     "date": "2026-12-20T20:54:56.282921+00:00",
@@ -11054,61 +11111,6 @@
     "domain": "fats-na-gamma.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/fats-na-gamma.amazon.com.html",
     "date": "2026-12-18T03:05:16.347539+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "reviews-ops-tools-na.aka.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/reviews-ops-tools-na.aka.amazon.com.html",
-    "date": "2026-12-18T03:05:16.334658+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "drt-log-parse-alpha.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/drt-log-parse-alpha.corp.amazon.com.html",
-    "date": "2026-12-18T03:05:16.305202+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "removals-portal-it.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/removals-portal-it.amazon.com.html",
-    "date": "2026-12-18T03:05:16.278861+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "tfp-kibana-na.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/tfp-kibana-na.integ.amazon.com.html",
-    "date": "2026-12-18T03:05:16.263384+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "browse-bsf-explorer-cn.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/browse-bsf-explorer-cn.amazon.com.html",
-    "date": "2026-12-18T03:05:16.242151+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
