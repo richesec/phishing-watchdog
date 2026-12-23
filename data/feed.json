@@ -1,5 +1,42 @@
 [
   {
+    "domain": "image.emails.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.emails.paypal.com.html",
+    "date": "2026-12-23T03:58:30.561334+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "image.updates.uniquephoto.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.updates.uniquephoto.com.html",
+    "date": "2026-12-23T03:58:30.522151+00:00",
+    "mx": false,
+    "keywords": [
+      "update"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "image.services.maxwellmed.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.services.maxwellmed.com.html",
+    "date": "2026-12-23T03:58:30.473523+00:00",
+    "mx": false,
+    "keywords": [
+      "service"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
     "domain": "beta.partner-portal.pv.amazon.dev",
     "link": "https://richesec.github.io/phishing-watchdog/check/beta.partner-portal.pv.amazon.dev.html",
     "date": "2026-12-21T13:47:22.380638+00:00",
@@ -11080,39 +11117,6 @@
     "domain": "gamma-na-compass.corp.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/gamma-na-compass.corp.amazon.com.html",
     "date": "2026-12-18T03:05:16.672640+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "dlfs-qmh-pdx-d.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/dlfs-qmh-pdx-d.integ.amazon.com.html",
-    "date": "2026-12-18T03:05:16.649377+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "profiler-antipattern-knowledge-base-api-prod.aka.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/profiler-antipattern-knowledge-base-api-prod.aka.amazon.com.html",
-    "date": "2026-12-18T03:05:16.609939+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "conference-alpha.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/conference-alpha.integ.amazon.com.html",
-    "date": "2026-12-18T03:05:16.596859+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
