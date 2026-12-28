@@ -1,5 +1,60 @@
 [
   {
+    "domain": "enterprise-staging.gemini.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/enterprise-staging.gemini.google.com.html",
+    "date": "2026-12-28T15:03:37.267884+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "enterprise-autopush.gemini.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/enterprise-autopush.gemini.google.com.html",
+    "date": "2026-12-28T15:03:37.231113+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "enterprise.gemini.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/enterprise.gemini.google.com.html",
+    "date": "2026-12-28T15:03:37.204192+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "antigravity.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/antigravity.google.com.html",
+    "date": "2026-12-28T15:03:37.168767+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "lti.gemini.google.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/lti.gemini.google.com.html",
+    "date": "2026-12-28T15:03:37.125650+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "www.zukunftswerkstatt.de",
     "link": "https://richesec.github.io/phishing-watchdog/check/www.zukunftswerkstatt.de.html",
     "date": "2026-12-28T03:50:20.552697+00:00",
@@ -11130,61 +11185,6 @@
     "domain": "aea-console-canary-2.aea.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/aea-console-canary-2.aea.amazon.com.html",
     "date": "2026-12-20T20:54:53.461913+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "alt2.aspmx.l.google.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/alt2.aspmx.l.google.com.html",
-    "date": "2026-12-20T20:54:53.359211+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "google",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "djs-snowfort-iad.iad.proxy.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/djs-snowfort-iad.iad.proxy.amazon.com.html",
-    "date": "2026-12-20T20:54:53.342340+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "api-dashboard-thf.ec2.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/api-dashboard-thf.ec2.amazon.com.html",
-    "date": "2026-12-20T20:54:53.303154+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "substrate-pdx80-zhengyli.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/substrate-pdx80-zhengyli.corp.amazon.com.html",
-    "date": "2026-12-20T20:54:53.234489+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "petoskey-na-beta.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/petoskey-na-beta.integ.amazon.com.html",
-    "date": "2026-12-20T20:54:53.215374+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
