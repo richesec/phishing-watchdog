@@ -1,5 +1,99 @@
 [
   {
+    "domain": "image.updates.uniquephoto.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.updates.uniquephoto.com.html",
+    "date": "2026-12-29T14:11:55.446882+00:00",
+    "mx": false,
+    "keywords": [
+      "update"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "image.emails.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.emails.paypal.com.html",
+    "date": "2026-12-29T14:11:55.432973+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "mlcc.google.cn",
+    "link": "https://richesec.github.io/phishing-watchdog/check/mlcc.google.cn.html",
+    "date": "2026-12-29T14:11:55.407917+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "google",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "image.services.maxwellmed.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/image.services.maxwellmed.com.html",
+    "date": "2026-12-29T14:11:55.374351+00:00",
+    "mx": false,
+    "keywords": [
+      "service"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "www.test13.stage.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/www.test13.stage.paypal.com.html",
+    "date": "2026-12-29T14:11:55.193248+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "data.fastlane-email.paypal.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/data.fastlane-email.paypal.com.html",
+    "date": "2026-12-29T14:11:55.126664+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
+    "domain": "looker-staging.chronicle.security",
+    "link": "https://richesec.github.io/phishing-watchdog/check/looker-staging.chronicle.security.html",
+    "date": "2026-12-29T14:11:55.090583+00:00",
+    "mx": false,
+    "keywords": [
+      "security"
+    ],
+    "brand_match": null,
+    "brand_similarity": null,
+    "threat_score": 5,
+    "threat_level": "LOW"
+  },
+  {
+    "domain": "payflowpro.ccg13.slc.paypalinc.com",
+    "link": "https://richesec.github.io/phishing-watchdog/check/payflowpro.ccg13.slc.paypalinc.com.html",
+    "date": "2026-12-29T14:11:54.949856+00:00",
+    "mx": false,
+    "keywords": [],
+    "brand_match": "paypal",
+    "brand_similarity": 1.0,
+    "threat_score": 35,
+    "threat_level": "MEDIUM"
+  },
+  {
     "domain": "www.paypal-marketing.ca",
     "link": "https://richesec.github.io/phishing-watchdog/check/www.paypal-marketing.ca.html",
     "date": "2026-12-29T01:23:03.500846+00:00",
@@ -11101,94 +11195,6 @@
     "domain": "email-list-test.corp.amazon.com",
     "link": "https://richesec.github.io/phishing-watchdog/check/email-list-test.corp.amazon.com.html",
     "date": "2026-12-23T22:26:18.642554+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "s9-dra-bidder-beta-dub.aka.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/s9-dra-bidder-beta-dub.aka.amazon.com.html",
-    "date": "2026-12-23T22:26:18.638979+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "beta.slate.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/beta.slate.amazon.com.html",
-    "date": "2026-12-23T22:26:18.634784+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "elasticsearch-enki-eu-gamma-dub.dub.proxy.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/elasticsearch-enki-eu-gamma-dub.dub.proxy.amazon.com.html",
-    "date": "2026-12-23T22:26:18.615619+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "awsinvestments.aka.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/awsinvestments.aka.corp.amazon.com.html",
-    "date": "2026-12-23T22:26:18.611868+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "d2cs-de-iad.iad.proxy.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/d2cs-de-iad.iad.proxy.amazon.com.html",
-    "date": "2026-12-23T22:26:18.608564+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "freeway.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/freeway.amazon.com.html",
-    "date": "2026-12-23T22:26:18.604147+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "showmethebonus.corp.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/showmethebonus.corp.amazon.com.html",
-    "date": "2026-12-23T22:26:18.600339+00:00",
-    "mx": false,
-    "keywords": [],
-    "brand_match": "amazon",
-    "brand_similarity": 1.0,
-    "threat_score": 35,
-    "threat_level": "MEDIUM"
-  },
-  {
-    "domain": "celebrate.integ.amazon.com",
-    "link": "https://richesec.github.io/phishing-watchdog/check/celebrate.integ.amazon.com.html",
-    "date": "2026-12-23T22:26:18.596466+00:00",
     "mx": false,
     "keywords": [],
     "brand_match": "amazon",
